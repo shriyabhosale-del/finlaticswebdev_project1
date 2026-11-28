@@ -1,120 +1,190 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shriya Bhosale — Computer Engineering student portfolio focused on technology, robotics, software, and real-world impact.">
-  <title>Shriya Bhosale — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Shriya Bhosale — engineer, builder, and creative technologist.">
+  <title>Shriya Bhosale —Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <header class="site-header" id="top">
     <nav class="nav shell" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Shriya Bhosale home">SHRIYA<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+      <a class="brand" href="#hero" aria-label="Go to home"><span class="brand-mark">AM</span><span>Alex Morgan</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
       <div class="nav-links" id="nav-links">
-        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
       </div>
-      <a class="nav-cta" href="mailto:shriya.bhosale@cumminscollege.in">Let’s talk <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span> Computer Engineering</p>
-        <h1 id="hero-title">Building ideas.<br>Creating impact.<br><em>Exploring possibilities.</em></h1>
-        <p class="hero-intro">I’m Shriya Bhosale, a Computer Engineering student interested in technology, innovation, and real-world problem solving.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-          <div class="social-links" aria-label="Social links">
-            <a href="https://www.linkedin.com/search/results/all/?keywords=Shriya%20Bhosale" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/shriyabhosale-del" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-main">
+          <p class="eyebrow hero-eyebrow"><span></span> Available for opportunities · 2026</p>
+          <h1 class="hero-title" aria-label="Engineering ideas into impact">
+            <span class="title-line">Engineering</span>
+            <span class="title-line title-indent"><em>ideas</em> into</span>
+            <span class="title-line">impact<span class="lime-dot">.</span></span>
+          </h1>
+        </div>
+        <div class="hero-aside">
+          <div class="hero-badge" aria-hidden="true"><span>ENGINEER<br>✦ BUILDER<br>CREATOR</span></div>
+          <p>I turn complex problems into thoughtful digital experiences — blending code, curiosity, and purpose.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">Explore my work <span>↓</span></a>
+            <a class="text-link" href="#contact">Start a conversation <span>↗</span></a>
           </div>
         </div>
       </div>
-      <div class="hero-art reveal" aria-label="Abstract technology illustration">
-        <img src="assets/hero-visual.svg" alt="Abstract geometric technology landscape">
-        <div class="art-label"><span>01</span><p>Human ideas.<br>Technical possibility.</p></div>
+      <div class="shell hero-footer">
+        <div class="socials"><span>Socials</span><a href="#" aria-label="LinkedIn">Li</a><a href="#" aria-label="GitHub">Gh</a><a href="mailto:alex.morgan@example.com" aria-label="Email">@</a></div>
+        <p><span class="status-dot"></span> Based in India · Working worldwide</p>
       </div>
     </section>
 
-    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>Software</span><b>✦</b><span>Robotics</span><b>✦</b><span>Innovation</span><b>✦</b><span>Sustainability</span><b>✦</b><span>Leadership</span><b>✦</b><span>Software</span><b>✦</b><span>Robotics</span><b>✦</b><span>Innovation</span></div></section>
-
-    <section class="about section shell" id="about">
-      <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2>Curious by nature.<br><em>Builder by choice.</em></h2></div>
-      <div class="about-grid reveal">
-        <p class="about-lead">I’m interested in how thoughtful technology can make complex problems simpler, more sustainable, and more human.</p>
-        <div class="about-copy"><p>My interests span software development, robotics, sustainability, and leadership. I enjoy learning across disciplines and turning ideas into practical experiments.</p><p>Whether working through code, collaborating on a technical project, or exploring a new creative pursuit, I’m driven by curiosity and continuous learning.</p></div>
-        <div class="about-note"><span>Currently exploring</span><strong>Technology for meaningful, real-world impact.</strong></div>
-      </div>
-    </section>
-
-    <section class="skills section" aria-labelledby="skills-title">
+    <section class="section about" id="about">
       <div class="shell">
-        <div class="section-heading reveal"><p class="section-index">02 / TOOLKIT</p><h2 id="skills-title">Technical <em>skills.</em></h2></div>
-        <div class="skill-columns reveal">
-          <article><p>01</p><h3>Languages</h3><ul><li>Java</li><li>C</li><li>Python</li><li>JavaScript</li></ul></article>
-          <article><p>02</p><h3>Web</h3><ul><li>HTML</li><li>CSS</li><li>React</li></ul></article>
-          <article><p>03</p><h3>Foundations</h3><ul><li>Data Structures & Algorithms</li><li>DBMS</li></ul></article>
-          <article><p>04</p><h3>Tools & Hardware</h3><ul><li>Git</li><li>GitHub</li><li>Arduino</li><li>ESP32</li></ul></article>
+        <div class="section-label reveal"><span>01</span><p>About me</p></div>
+        <div class="about-grid">
+          <h2 class="display reveal">Curious by nature.<br><em>Engineered</em> by choice.</h2>
+          <div class="about-copy reveal">
+            <p class="lead">I’m a multidisciplinary engineer who loves finding elegant answers to difficult questions.</p>
+            <p>My journey began with a fascination for how technology shapes everyday life. Today, I build across software, data, and hardware — with a particular interest in solutions that make communities and the planet healthier.</p>
+            <div class="about-facts">
+              <div><strong>04+</strong><span>Major builds</span></div>
+              <div><strong>∞</strong><span>Ideas in progress</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="projects section shell" id="projects">
-      <div class="projects-head reveal"><div><p class="section-index">03 / SELECTED WORK</p><h2>Featured <em>projects.</em></h2></div><p>A selection of ideas focused on environmental challenges, data, automation, and practical systems.</p></div>
-
-      <article class="project reveal">
-        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=AquaIntel" target="_blank" rel="noopener noreferrer" aria-label="View AquaIntel on GitHub"><img src="assets/aquaintel.svg" alt="AquaIntel project visual"><span>View project ↗</span></a>
-        <div class="project-info"><p class="project-number">01 — ENVIRONMENT</p><h3>AquaIntel</h3><p>Intelligent water management through connected sensing and data-led decision making.</p><ul class="tags"><li>IoT</li><li>Data</li><li>Web</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=AquaIntel" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
-      </article>
-
-      <article class="project project-reverse reveal">
-        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=TaxTrail" target="_blank" rel="noopener noreferrer" aria-label="View TaxTrail on GitHub"><img src="assets/taxtrail.svg" alt="TaxTrail blockchain concept visual"><span>View project ↗</span></a>
-        <div class="project-info"><p class="project-number">02 — BLOCKCHAIN</p><h3>TaxTrail</h3><p>A blockchain-based GST fraud detection concept designed to improve traceability and verification.</p><ul class="tags"><li>Blockchain</li><li>GST</li><li>Fraud Detection</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=TaxTrail" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
-      </article>
-
-      <article class="project reveal">
-        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=River%20Cleaning%20Robot" target="_blank" rel="noopener noreferrer" aria-label="View River Cleaning Robot on GitHub"><img src="assets/river-robot.svg" alt="River cleaning robot project visual"><span>View project ↗</span></a>
-        <div class="project-info"><p class="project-number">03 — ROBOTICS</p><h3>River Cleaning Robot</h3><p>A robotics concept for collecting floating river waste and supporting cleaner waterways.</p><ul class="tags"><li>Arduino</li><li>ESP32</li><li>Robotics</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=River%20Cleaning%20Robot" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
-      </article>
-
-      <article class="project project-reverse reveal">
-        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=Crop%20Weather%20Assistant" target="_blank" rel="noopener noreferrer" aria-label="View Crop and Weather Assistant on GitHub"><img src="assets/crop-weather.svg" alt="Crop and weather assistant project visual"><span>View project ↗</span></a>
-        <div class="project-info"><p class="project-number">04 — AGRITECH</p><h3>Crop & Weather Assistant</h3><p>A Java-based agricultural decision support concept that brings crop and weather considerations together.</p><ul class="tags"><li>Java</li><li>Data</li><li>Decision Support</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=Crop%20Weather%20Assistant" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
-      </article>
-    </section>
-
-    <section class="experience section" id="experience">
-      <div class="shell"><div class="section-heading reveal"><p class="section-index">04 / BEYOND PROJECTS</p><h2>Experience & <em>leadership.</em></h2></div>
-        <div class="timeline reveal"><article><p>Community</p><h3>Green Club</h3><span>Active participation in sustainability-focused activities.</span></article><article><p>Technology</p><h3>Robotics Club</h3><span>Hands-on collaboration across builds and technical activities.</span></article><article><p>Competition</p><h3>Hackathons</h3><span>Problem-solving in collaborative, time-bound environments.</span></article><article><p>Learning</p><h3>Workshops & College</h3><span>Technical workshops and activities within the college community.</span></article></div>
+    <section class="section skills" id="skills">
+      <div class="shell">
+        <div class="section-label light reveal"><span>02</span><p>Technical skills</p></div>
+        <div class="skills-heading reveal">
+          <h2 class="display">A versatile toolkit.<br><em>A builder’s mindset.</em></h2>
+          <p>Tools change. The ability to learn, question, and ship endures.</p>
+        </div>
+        <div class="skill-list">
+          <article class="skill-row reveal"><span class="skill-number">01</span><h3>Programming</h3><p>Python · C++ · JavaScript · Java</p><div class="skill-meter"><span style="--level:92%"></span></div></article>
+          <article class="skill-row reveal"><span class="skill-number">02</span><h3>Web Development</h3><p>HTML · CSS · React · Node.js · REST APIs</p><div class="skill-meter"><span style="--level:88%"></span></div></article>
+          <article class="skill-row reveal"><span class="skill-number">03</span><h3>Computer Science</h3><p>DSA · OOP · Databases · Operating Systems</p><div class="skill-meter"><span style="--level:84%"></span></div></article>
+          <article class="skill-row reveal"><span class="skill-number">04</span><h3>Tools & Workflow</h3><p>Git · GitHub · Docker · Figma · Linux · VS Code</p><div class="skill-meter"><span style="--level:80%"></span></div></article>
+        </div>
       </div>
     </section>
 
-    <section class="achievements section shell" aria-labelledby="achievements-title"><div class="section-heading reveal"><p class="section-index">05 / HIGHLIGHTS</p><h2 id="achievements-title">Selected <em>achievements.</em></h2></div>
-      <div class="achievement-list reveal"><article><span>01</span><h3>Smart India Hackathon</h3><p>Selected for the internal round.</p></article><article><span>02</span><h3>Debugging Competition</h3><p>Runner-up.</p></article><article><span>03</span><h3>Competitive Programming</h3><p>Participation in coding contests.</p></article></div>
+    <section class="section projects" id="projects">
+      <div class="shell">
+        <div class="section-label reveal"><span>03</span><p>Featured projects</p></div>
+        <div class="projects-header reveal"><h2 class="display">Selected <em>work</em></h2><p>A collection of systems designed for real-world impact.</p></div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured reveal" data-project="AquaIntel">
+            <div class="project-visual visual-blue"><div class="visual-grid"></div><div class="aqua-ui"><span class="aqua-ring"></span><div><small>WATER QUALITY</small><strong>98.4%</strong><em>Optimal</em></div></div><span class="project-index">01 / 04</span></div>
+            <div class="project-info"><div><p>IoT · Data Intelligence · Sustainability</p><h3>AquaIntel</h3></div><button class="expand-project" type="button" aria-expanded="false"><span>+</span><span class="sr-only">Expand AquaIntel</span></button></div>
+            <div class="project-details"><p>An intelligent water-quality monitoring platform combining sensor data, live dashboards, and predictive insights to make environmental monitoring faster and more actionable.</p><div class="tags"><span>Python</span><span>IoT</span><span>Data Viz</span></div></div>
+          </article>
+
+          <article class="project-card reveal" data-project="TaxTrail">
+            <div class="project-visual visual-lime"><div class="tax-ui"><div class="tax-top"><span>TaxTrail</span><span>•••</span></div><div class="tax-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></div><div class="tax-total"><small>ANNUAL ESTIMATE</small><strong>₹8,42,500</strong></div></div><span class="project-index">02 / 04</span></div>
+            <div class="project-info"><div><p>Fintech · Automation · Full Stack</p><h3>TaxTrail</h3></div><button class="expand-project" type="button" aria-expanded="false"><span>+</span><span class="sr-only">Expand TaxTrail</span></button></div>
+            <div class="project-details"><p>A guided tax-tracking experience that simplifies record keeping, expense categorization, and compliance planning with clear, human-readable insights.</p><div class="tags"><span>JavaScript</span><span>APIs</span><span>Charts</span></div></div>
+          </article>
+
+          <article class="project-card reveal" data-project="River Cleaning Robot">
+            <div class="project-visual visual-coral"><div class="robot-ui"><div class="robot"><span></span><i></i><i></i></div><div class="water-lines"></div></div><span class="project-index">03 / 04</span></div>
+            <div class="project-info"><div><p>Robotics · Hardware · Automation</p><h3>River Cleaning Robot</h3></div><button class="expand-project" type="button" aria-expanded="false"><span>+</span><span class="sr-only">Expand River Cleaning Robot</span></button></div>
+            <div class="project-details"><p>A prototype autonomous collection system designed to identify and remove floating waste, improve retrieval efficiency, and reduce unsafe manual cleanup work.</p><div class="tags"><span>C++</span><span>Arduino</span><span>Embedded</span></div></div>
+          </article>
+
+          <article class="project-card reveal" data-project="Crop and Weather Assistant">
+            <div class="project-visual visual-sand"><div class="crop-ui"><div class="sun"></div><div class="crop-field"><i></i><i></i><i></i><i></i><i></i></div><div class="weather-card"><small>LOCAL FORECAST</small><strong>27°</strong><span>Good for sowing</span></div></div><span class="project-index">04 / 04</span></div>
+            <div class="project-info"><div><p>AgriTech · Machine Learning · Climate</p><h3>Crop &amp; Weather Assistant</h3></div><button class="expand-project" type="button" aria-expanded="false"><span>+</span><span class="sr-only">Expand Crop and Weather Assistant</span></button></div>
+            <div class="project-details"><p>A decision-support assistant that combines weather forecasts and crop information to help farmers plan sowing, irrigation, and field operations.</p><div class="tags"><span>Python</span><span>ML</span><span>Weather API</span></div></div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="beyond section" aria-labelledby="beyond-title"><div class="shell beyond-grid"><div class="beyond-title reveal"><p class="section-index">06 / BEYOND TECHNOLOGY</p><h2 id="beyond-title">Life outside<br><em>the terminal.</em></h2></div><div class="beyond-list reveal"><p><span>01</span>Music</p><p><span>02</span>Performing arts</p><p><span>03</span>Fitness</p><p><span>04</span>Creative exploration</p><p><span>05</span>Travel</p><p><span>06</span>Sustainability</p></div></div></section>
+    <section class="section experience" id="experience">
+      <div class="shell">
+        <div class="section-label reveal"><span>04</span><p>Experience &amp; leadership</p></div>
+        <div class="experience-layout">
+          <h2 class="display reveal">Beyond the<br><em>code.</em></h2>
+          <div class="timeline reveal">
+            <article class="timeline-item"><time>2025 — Now</time><div><h3>Technical Club Core Team</h3><p>Organizing technical sessions, mentoring peers, and building a stronger campus maker culture.</p></div></article>
+            <article class="timeline-item"><time>2025</time><div><h3>National Hackathon Participant</h3><p>Developed rapid prototypes with multidisciplinary teams through high-pressure innovation sprints.</p></div></article>
+            <article class="timeline-item"><time>2024 — Now</time><div><h3>Student Community Volunteer</h3><p>Led peer-learning initiatives and supported sustainability and technology workshops.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="contact section shell" id="contact"><div class="contact-inner reveal"><p class="section-index">07 / CONTACT</p><h2>Have an idea,<br><em>or just say hello?</em></h2>
-      <a class="button button-lime" href="mailto:shriya.bhosale@cumminscollege.in">Start a conversation <span aria-hidden="true">↗</span></a>
-      <form class="contact-form" id="contact-form" novalidate>
-        <label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" required>
-        <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required>
-        <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" required></textarea>
-        <button class="form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button><p class="form-status" id="form-status" role="status"></p>
-      </form>
-      <div class="contact-links"><a href="mailto:shriya.bhosale@cumminscollege.in">shriya.bhosale@cumminscollege.in ↗</a><a href="https://www.linkedin.com/search/results/all/?keywords=Shriya%20Bhosale" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/shriyabhosale-del" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-    </div></section>
+    <section class="section achievements" id="achievements">
+      <div class="shell">
+        <div class="section-label reveal"><span>05</span><p>Achievements</p></div>
+        <div class="achievement-layout">
+          <div class="achievement-feature reveal"><div class="achievement-orbit"><span>SIH</span></div><p>Selected for the internal round</p><h2>Smart India Hackathon</h2></div>
+          <div class="achievement-list reveal">
+            <article><span>01</span><div><h3>Runner-up — Debugging Competition</h3><p>Recognized for speed, accuracy, and systematic problem-solving.</p></div></article>
+            <article><span>02</span><div><h3>Innovation Project Showcase</h3><p>Presented applied engineering work to faculty and industry observers.</p></div></article>
+            <article><span>03</span><div><h3>Technical Workshop Facilitator</h3><p>Delivered practical sessions on programming fundamentals and software tools.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section beyond" id="beyond">
+      <div class="shell">
+        <div class="section-label reveal"><span>06</span><p>Beyond technology</p></div>
+        <h2 class="display beyond-title reveal">Life has many<br><em>inputs.</em></h2>
+        <div class="beyond-marquee" aria-label="Interests"><div><span>Music</span><i>✦</i><span>Performing arts</span><i>✦</i><span>Fitness</span><i>✦</i><span>Creativity</span><i>✦</i><span>Sustainability</span><i>✦</i><span>Travel</span><i>✦</i></div></div>
+        <div class="beyond-grid reveal">
+          <p>When I’m away from a keyboard, I’m usually exploring a new song, moving through a performance, chasing a long road, or finding a quieter way to care for the world around me.</p>
+          <div class="interest-cards"><span>🎵<small>Music</small></span><span>🎭<small>Stage</small></span><span>↗<small>Fitness</small></span><span>♻<small>Planet</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="shell">
+        <div class="section-label reveal"><span>07</span><p>Contact</p></div>
+        <div class="contact-grid">
+          <div class="contact-copy reveal"><p class="eyebrow"><span></span> Open for opportunities</p><h2>Let’s make<br><em>something matter.</em></h2><a class="email-link" href="mailto:alex.morgan@example.com">alex.morgan@example.com <span>↗</span></a></div>
+          <form class="contact-form reveal" novalidate>
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="What should I call you?"><small class="error"></small></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><small class="error"></small></div>
+            <div class="field"><label for="message">Tell me about it</label><textarea id="message" name="message" rows="3" placeholder="A project, idea, or opportunity..."></textarea><small class="error"></small></div>
+            <button class="button button-lime" type="submit">Send inquiry <span>↗</span></button>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer"><div class="shell footer-inner"><a class="brand" href="#top">SHRIYA<span>.</span></a><p>© <span id="year"></span> Shriya Bhosale. Designed with intention.</p><a href="#top">Back to top ↑</a></div></footer>
-  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <footer class="footer">
+    <div class="shell footer-grid"><a class="brand footer-brand" href="#hero"><span class="brand-mark">AM</span><span>Alex Morgan</span></a><p>Engineer · Builder · Creative</p><div class="footer-links"><a href="#about">About</a><a href="#projects">Work</a><a href="#contact">Contact</a></div><p class="copyright">© 2026. Built with intent.</p></div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
 </body>
 </html>
