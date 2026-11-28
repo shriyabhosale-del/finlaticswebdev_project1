@@ -1,112 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shriya Bhosale — Computer Engineering student portfolio focused on technology, robotics, software, and real-world impact.">
+  <title>Shriya Bhosale — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-
-  <body class="bg-slate-950 text-white">
-    <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur border-b border-slate-800">
-      <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <h1 class="text-2xl font-bold text-cyan-400">MyPortfolio</h1>
-
-        <ul class="flex gap-6 text-sm md:text-base">
-          <li><a href="#hero" class="hover:text-cyan-400">Home</a></li>
-          <li><a href="#about" class="hover:text-cyan-400">About</a></li>
-          <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
-          <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <section id="hero" class="min-h-screen flex items-center justify-center px-6">
-      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
-            Hi, I'm <span class="text-cyan-400">Your Name</span>
-          </h1>
-
-          <p class="text-slate-300 text-lg mb-8">
-            Aspiring Web Developer passionate about building beautiful and responsive websites.
-          </p>
-
-          <div class="flex gap-4">
-            <a href="#projects" class="bg-cyan-400 text-black px-6 py-3 rounded-xl font-semibold">
-              View Projects
-            </a>
-
-            <a href="#contact" class="border border-cyan-400 text-cyan-400 px-6 py-3 rounded-xl">
-              Contact Me
-            </a>
-          </div>
-        </div>
-
-        <div class="flex justify-center">
-          <img
-            src="assets/profile-placeholder.jpg"
-            alt="Profile"
-            class="w-72 h-72 object-cover rounded-full border-4 border-cyan-400 shadow-2xl"
-          />
-        </div>
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Shriya Bhosale home">SHRIYA<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
       </div>
-    </section>
+      <a class="nav-cta" href="mailto:shriya.bhosale@cumminscollege.in">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-    <section id="about" class="py-24 px-6 bg-slate-900">
-      <div class="max-w-5xl mx-auto text-center">
-        <h2 class="text-4xl font-bold mb-8 text-cyan-400">About Me</h2>
-
-        <p class="text-slate-300 text-lg leading-8 max-w-3xl mx-auto">
-          I enjoy creating modern websites using HTML, CSS, and Tailwind CSS.
-        </p>
-      </div>
-    </section>
-
-    <section id="projects" class="py-24 px-6">
-      <div class="max-w-6xl mx-auto">
-        <h2 class="text-4xl font-bold text-center mb-14 text-cyan-400">
-          Projects
-        </h2>
-
-        <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
-            <img src="assets/project-1.png" alt="Project" class="w-full h-52 object-cover" />
-
-            <div class="p-6">
-              <h3 class="text-2xl font-semibold mb-3">Project One</h3>
-
-              <p class="text-slate-400 mb-4">
-                A responsive website built using HTML, CSS, and Tailwind.
-              </p>
-
-              <a href="#" class="text-cyan-400 hover:underline">
-                View Project
-              </a>
-            </div>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Computer Engineering</p>
+        <h1 id="hero-title">Building ideas.<br>Creating impact.<br><em>Exploring possibilities.</em></h1>
+        <p class="hero-intro">I’m Shriya Bhosale, a Computer Engineering student interested in technology, innovation, and real-world problem solving.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <div class="social-links" aria-label="Social links">
+            <a href="https://www.linkedin.com/search/results/all/?keywords=Shriya%20Bhosale" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/shriyabhosale-del" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
         </div>
       </div>
-    </section>
-
-    <section id="contact" class="py-24 px-6 bg-slate-900">
-      <div class="max-w-3xl mx-auto">
-        <h2 class="text-4xl font-bold text-center mb-12 text-cyan-400">
-          Contact Me
-        </h2>
-
-        <form class="space-y-6">
-          <input type="text" placeholder="Name" class="w-full px-4 py-3 rounded-xl bg-slate-800" />
-          <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-xl bg-slate-800" />
-          <textarea rows="5" placeholder="Message" class="w-full px-4 py-3 rounded-xl bg-slate-800"></textarea>
-
-          <button type="submit" class="bg-cyan-400 text-black px-6 py-3 rounded-xl font-semibold">
-            Send Message
-          </button>
-        </form>
+      <div class="hero-art reveal" aria-label="Abstract technology illustration">
+        <img src="assets/hero-visual.svg" alt="Abstract geometric technology landscape">
+        <div class="art-label"><span>01</span><p>Human ideas.<br>Technical possibility.</p></div>
       </div>
     </section>
-  </body>
+
+    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>Software</span><b>✦</b><span>Robotics</span><b>✦</b><span>Innovation</span><b>✦</b><span>Sustainability</span><b>✦</b><span>Leadership</span><b>✦</b><span>Software</span><b>✦</b><span>Robotics</span><b>✦</b><span>Innovation</span></div></section>
+
+    <section class="about section shell" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2>Curious by nature.<br><em>Builder by choice.</em></h2></div>
+      <div class="about-grid reveal">
+        <p class="about-lead">I’m interested in how thoughtful technology can make complex problems simpler, more sustainable, and more human.</p>
+        <div class="about-copy"><p>My interests span software development, robotics, sustainability, and leadership. I enjoy learning across disciplines and turning ideas into practical experiments.</p><p>Whether working through code, collaborating on a technical project, or exploring a new creative pursuit, I’m driven by curiosity and continuous learning.</p></div>
+        <div class="about-note"><span>Currently exploring</span><strong>Technology for meaningful, real-world impact.</strong></div>
+      </div>
+    </section>
+
+    <section class="skills section" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="section-heading reveal"><p class="section-index">02 / TOOLKIT</p><h2 id="skills-title">Technical <em>skills.</em></h2></div>
+        <div class="skill-columns reveal">
+          <article><p>01</p><h3>Languages</h3><ul><li>Java</li><li>C</li><li>Python</li><li>JavaScript</li></ul></article>
+          <article><p>02</p><h3>Web</h3><ul><li>HTML</li><li>CSS</li><li>React</li></ul></article>
+          <article><p>03</p><h3>Foundations</h3><ul><li>Data Structures & Algorithms</li><li>DBMS</li></ul></article>
+          <article><p>04</p><h3>Tools & Hardware</h3><ul><li>Git</li><li>GitHub</li><li>Arduino</li><li>ESP32</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section shell" id="projects">
+      <div class="projects-head reveal"><div><p class="section-index">03 / SELECTED WORK</p><h2>Featured <em>projects.</em></h2></div><p>A selection of ideas focused on environmental challenges, data, automation, and practical systems.</p></div>
+
+      <article class="project reveal">
+        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=AquaIntel" target="_blank" rel="noopener noreferrer" aria-label="View AquaIntel on GitHub"><img src="assets/aquaintel.svg" alt="AquaIntel project visual"><span>View project ↗</span></a>
+        <div class="project-info"><p class="project-number">01 — ENVIRONMENT</p><h3>AquaIntel</h3><p>Intelligent water management through connected sensing and data-led decision making.</p><ul class="tags"><li>IoT</li><li>Data</li><li>Web</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=AquaIntel" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
+      </article>
+
+      <article class="project project-reverse reveal">
+        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=TaxTrail" target="_blank" rel="noopener noreferrer" aria-label="View TaxTrail on GitHub"><img src="assets/taxtrail.svg" alt="TaxTrail blockchain concept visual"><span>View project ↗</span></a>
+        <div class="project-info"><p class="project-number">02 — BLOCKCHAIN</p><h3>TaxTrail</h3><p>A blockchain-based GST fraud detection concept designed to improve traceability and verification.</p><ul class="tags"><li>Blockchain</li><li>GST</li><li>Fraud Detection</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=TaxTrail" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
+      </article>
+
+      <article class="project reveal">
+        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=River%20Cleaning%20Robot" target="_blank" rel="noopener noreferrer" aria-label="View River Cleaning Robot on GitHub"><img src="assets/river-robot.svg" alt="River cleaning robot project visual"><span>View project ↗</span></a>
+        <div class="project-info"><p class="project-number">03 — ROBOTICS</p><h3>River Cleaning Robot</h3><p>A robotics concept for collecting floating river waste and supporting cleaner waterways.</p><ul class="tags"><li>Arduino</li><li>ESP32</li><li>Robotics</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=River%20Cleaning%20Robot" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
+      </article>
+
+      <article class="project project-reverse reveal">
+        <a class="project-image" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=Crop%20Weather%20Assistant" target="_blank" rel="noopener noreferrer" aria-label="View Crop and Weather Assistant on GitHub"><img src="assets/crop-weather.svg" alt="Crop and weather assistant project visual"><span>View project ↗</span></a>
+        <div class="project-info"><p class="project-number">04 — AGRITECH</p><h3>Crop & Weather Assistant</h3><p>A Java-based agricultural decision support concept that brings crop and weather considerations together.</p><ul class="tags"><li>Java</li><li>Data</li><li>Decision Support</li></ul><a class="text-link" href="https://github.com/shriyabhosale-del?tab=repositories&amp;q=Crop%20Weather%20Assistant" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
+      </article>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="shell"><div class="section-heading reveal"><p class="section-index">04 / BEYOND PROJECTS</p><h2>Experience & <em>leadership.</em></h2></div>
+        <div class="timeline reveal"><article><p>Community</p><h3>Green Club</h3><span>Active participation in sustainability-focused activities.</span></article><article><p>Technology</p><h3>Robotics Club</h3><span>Hands-on collaboration across builds and technical activities.</span></article><article><p>Competition</p><h3>Hackathons</h3><span>Problem-solving in collaborative, time-bound environments.</span></article><article><p>Learning</p><h3>Workshops & College</h3><span>Technical workshops and activities within the college community.</span></article></div>
+      </div>
+    </section>
+
+    <section class="achievements section shell" aria-labelledby="achievements-title"><div class="section-heading reveal"><p class="section-index">05 / HIGHLIGHTS</p><h2 id="achievements-title">Selected <em>achievements.</em></h2></div>
+      <div class="achievement-list reveal"><article><span>01</span><h3>Smart India Hackathon</h3><p>Selected for the internal round.</p></article><article><span>02</span><h3>Debugging Competition</h3><p>Runner-up.</p></article><article><span>03</span><h3>Competitive Programming</h3><p>Participation in coding contests.</p></article></div>
+    </section>
+
+    <section class="beyond section" aria-labelledby="beyond-title"><div class="shell beyond-grid"><div class="beyond-title reveal"><p class="section-index">06 / BEYOND TECHNOLOGY</p><h2 id="beyond-title">Life outside<br><em>the terminal.</em></h2></div><div class="beyond-list reveal"><p><span>01</span>Music</p><p><span>02</span>Performing arts</p><p><span>03</span>Fitness</p><p><span>04</span>Creative exploration</p><p><span>05</span>Travel</p><p><span>06</span>Sustainability</p></div></div></section>
+
+    <section class="contact section shell" id="contact"><div class="contact-inner reveal"><p class="section-index">07 / CONTACT</p><h2>Have an idea,<br><em>or just say hello?</em></h2>
+      <a class="button button-lime" href="mailto:shriya.bhosale@cumminscollege.in">Start a conversation <span aria-hidden="true">↗</span></a>
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" required>
+        <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required>
+        <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" required></textarea>
+        <button class="form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button><p class="form-status" id="form-status" role="status"></p>
+      </form>
+      <div class="contact-links"><a href="mailto:shriya.bhosale@cumminscollege.in">shriya.bhosale@cumminscollege.in ↗</a><a href="https://www.linkedin.com/search/results/all/?keywords=Shriya%20Bhosale" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/shriyabhosale-del" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><a class="brand" href="#top">SHRIYA<span>.</span></a><p>© <span id="year"></span> Shriya Bhosale. Designed with intention.</p><a href="#top">Back to top ↑</a></div></footer>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
 </html>
